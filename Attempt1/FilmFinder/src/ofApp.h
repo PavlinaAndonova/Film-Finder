@@ -12,7 +12,7 @@ public:
 
 	void searchFilms();
 
-	string apiKey = "da102738c0ab011a5d8ed6e5aa235bc6";
+	string apiKey = "";
 	string searchText = "";
 	string status = "Enter a film title to search.";
 
